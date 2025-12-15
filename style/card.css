@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main > .main-card-title{
+    width: 100%;
+    padding: 50px 185px;
+    background-color: #091521;
+    box-shadow: 0px 0px 10px balck;
+}
+main > .main-card-title > .title{
+    width: 100%;
+    padding: 50px 20px;
+    border-radius: 10px;
+    background-color: #1b2232;
+}
+main > .main-card-title > .title > h3{
+    color: #C29A39;
+}
+main > .main-card-title > .title > p{
+    color: white;
+    margin-top: 20px;
+    line-height: 25px;
+}
+
+/* card */
+main > .main-card-title > .main-card{
+    width: 100%;
+    padding: 50px 0px;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    /* background-color: aqua; */
+}
+main > .main-card-title > .main-card > .card{
+    width: 300px;
+    height: 350px;
+    flex: 0 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #1b2232;
+}
+main > .main-card-title > .main-card > .card > .card-header{
+    width: 100%;
+    height: 60%;
+    background-color: pink;
+}
+main > .main-card-title > .main-card > .card > .card-header > img{
+    width: 100%;
+    height: 100%;
+}
+main > .main-card-title > .main-card > .card > .card-body{
+    width: 100%;
+    height: 40%;
+    /* background-color: black; */
+    padding: 20px;
+}
+main > .main-card-title > .main-card > .card > .card-body > a{
+    text-decoration: none;
+    color: #A9CBF1;
+    line-height: 25px;
+    font-size: 15px;
+}
+main > .main-card-title > .main-card > .card:hover > .card-body > a{
+    color: white;
+    text-decoration: underline;
+}
+
+/* poster */
+main > .main-card-title > .main-poster{
+    width: 100%;
+    padding: 50px 0px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: red; */
+}
+main > .main-card-title > .main-poster > .link-poster{
+    width: 45%;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+main > .main-card-title > .main-poster > .link-poster > .poster{
+    width: 100%;
+    height: 90%;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: rebeccapurple;
+}
+main > .main-card-title > .main-poster > .link-poster > .poster > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+main > .main-card-title > .main-poster > .link-poster > a{
+    color: #A9CBF1;
+    font-size: 15px;
+    text-decoration: none;
+}
+main > .main-card-title > .main-poster > .link-poster > a:hover{
+    color: white;
+    text-decoration: underline;
+}

@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+header{
+    width: 100%;
+    height: 28vh;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header > .nav-top{
+    width: 100%;
+    height: 68%;
+    padding: 0px 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1B3351;
+    box-shadow: 0px 0px 15px black ;
+}
+header > .nav-top > img{
+    width: 250px;
+}
+header > .nav-top > .menu-top,
+header > .nav-bottom > .menu-bottom
+{
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+header > .nav-top > .menu-top > li,
+header > .nav-bottom > .menu-bottom > li
+{
+    padding: 15px;
+    cursor: pointer;
+}
+header > .nav-top > .menu-top > li:hover{
+    background-color: #091521;
+    border-radius: 10px;
+}
+header > .nav-top > .menu-top > li > a,
+header > .nav-bottom > .menu-bottom > li > a
+{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > a,
+header > .nav-top > .menu-top > li:nth-child(4) > i{
+    color: #CEA939;
+}
+header > .nav-top > .menu-top > li:nth-child(5){
+    padding: 12px;
+    border-radius: 0px;
+}
+header > .nav-top > .menu-top > li:nth-child(5) > img{
+    width: 35px;
+    padding: 1px;
+    border: 1px solid white;
+    border-radius: 2px;
+}
+/* style icon */
+header > .nav-top > .menu-top > li > i,
+header > .nav-bottom > .menu-bottom > li > i
+{
+    color: white;
+}
+/* rotate */
+header > .nav-top > .menu-top > li:hover > .fa-angle-down,
+header > .nav-bottom > .menu-bottom > li:hover > .fa-angle-down
+{
+    transform: rotate(180deg);
+}
+/* dropdown */
+header > .nav-top > .menu-top > li,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li{
+    position: relative;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown
+{
+    position: absolute;
+    width: 250px;
+    height: 0px;
+    overflow: hidden;
+    list-style-type: none;
+    right: 0;
+    top: 100%;
+    border-radius: 10px;
+    background-color: #091521;
+    transition: all .2s ease-in-out;
+}
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown{
+    left: 0;
+}
+/* hover drop down */
+header > .nav-top > .menu-top > li:hover:nth-child(4) > .dropdown,
+header > .nav-top > .menu-top > li:hover:nth-child(2) > .dropdown,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li:hover > .dropdown{
+    border: 1px solid gray;
+    height: 80px;
+    transition: all .2s ease-in-out;
+}
+/* height drop down2 */
+header > .nav-top > .menu-top > li:hover:nth-child(2) > .dropdown,
+header > .nav-bottom > .menu-bottom > li:hover > .dropdown
+{
+    height: 160px;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown > li,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown > li,
+/*  nav bottom*/
+header > .nav-bottom > .menu-bottom > li > .dropdown > li
+{
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown > li{
+    align-items: start;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown > li > a,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown > li > a,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li> .dropdown > li > a{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown > li:hover > a,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown > li:hover > a,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li> .dropdown > li:hover > a{
+    color: #CEA939;
+    text-decoration: underline;
+}
+/* nav bottom */
+header > .nav-bottom{
+    width: 100%;
+    height: 38%;
+    padding: 0px 10rem;
+    display: flex;
+    align-items: center;
+    background-color: #122133;
+    border-bottom: 1px solid white;
+}
